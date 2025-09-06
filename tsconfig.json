@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./public/dist",
+    "module": "esnext", // Keep for ES modules
+    "target": "es2016", // Suitable for modern browsers like Chrome
+    "types": [],
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true, // Enforces ES module syntax
+    "isolatedModules": true, // Ensures compatibility with ES modules
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+    "removeComments": true,
+    "noEmitOnError": true
+  },
+  "include": ["src/*.ts"]
+}

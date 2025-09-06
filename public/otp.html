@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Verification</title>
+    <link rel="stylesheet" href="otp.css">
+</head>
+<body>
+    <div class="container">
+        <h3 class="title">OTP Verification</h3>
+        <p>Please enter the OTP (One-Time Password) sent to your registered email/phone number to complete your verification.</p>
+        <div class="otp-inputs" id="otpInputs">
+            <input type="text" class="otp-box" maxlength="1" required>
+            <input type="text" class="otp-box" maxlength="1" required>
+            <input type="text" class="otp-box" maxlength="1" required>
+            <input type="text" class="otp-box" maxlength="1" required>
+        </div>
+        <div class="timer" id="timer">Remaining time: 00:59</div>
+        <a href="#" class="resend" id="resend">Didn't get the code? Resend</a>
+        <button type="button" class="btn verify" id="verifyBtn">Verify</button>
+        <button type="button" class="btn cancel" id="cancelBtn">Cancel</button>
+    </div>
+    <script type="module" src="../public/dist/otp.js"></script>
+</body>
+</html>
